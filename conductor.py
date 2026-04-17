@@ -8,7 +8,7 @@ GMAIL_USER = "webmail.ope@gmail.com"
 GMAIL_PASS = "@xr@pasS1" 
 PROXY_URL = "http://localhost:8081"
 PHISH_URL = f"{PROXY_URL}/phish/gmail?campaign=module9"
-DEBUG_LOG = r"C:\ProgramData\drill_debug.log"
+DEBUG_LOG = "conductor_debug.log"
 CHROME_PATH = r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"
 
 logging.basicConfig(
