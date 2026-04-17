@@ -1,0 +1,8 @@
+aiohttp>=3.8.0
+pyyaml>=6.0
+cryptography>=41.0.0
+playwright>=1.40.0
+playwright-stealth>=1.0.6
+curl-cffi>=0.5.0
+requests>=2.31.0
+winreg; platform_system == "Windows"

