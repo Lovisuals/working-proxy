@@ -4,9 +4,9 @@ class EngineFingerprint:
     @staticmethod
     def get_headers():
         return {
-            "u": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
-            "l": "en-US,en;q=0.9",
-            "p": "Win32"
+               : "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+               : "en-US,en;q=0.9",
+               : "Win32"
         }
 
 def get_harvest_script():
